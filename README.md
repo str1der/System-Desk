@@ -6,6 +6,7 @@ Python ve Tkinter tabanlı, Windows, macOS ve Linux üzerinde çalışabilecek b
 İlk aşamada sunucu envanteri ve bağlantı kontrolleri yapacak. İlerleyen aşamalarda SSH, PowerShell, Active Directory, Exchange ve vCenter entegrasyonları ekleyebileceğiz.
 
 ### Kullanacağımız teknolojiler
+
 | Teknoloji | Kullanım amacı |
 | :--- | :--- |
 | Python | Uygulama çekirdeği |
@@ -27,10 +28,7 @@ PHP MVC projemizde olduğu gibi burada da bütün kodları tek dosyaya yazmayaca
 
 Nihai hedefimiz şu dizin yapısı:
 
-## Proje Yapısı
-
-```markdown
-## Proje Yapısı
+### Proje Yapısı
 
 | Yapı | Açıklama |
 | :--- | ---: |
@@ -56,14 +54,15 @@ Nihai hedefimiz şu dizin yapısı:
 |     📁 **tests/** | Birim testleri |
 |     📄 `README.md` | Proje dokümantasyonu |
 |     📄 `requirements.txt` | Bağımlılıklar |
-```
 
-###  Bu kodda öğreneceğimiz ilk kavramlar:
-Kod	Görevi
-| import	| Modülün içe aktarılması |
-| as tk |	Modüle takma isim verilmesi |
-| tk.Tk() |	Ana pencere nesnesinin oluşturulması |
-| title() |	Nesnenin metodunun çağrılması |
-| geometry() |	Pencere boyutunun belirlenmesi |
-| minsize() |	Minimum pencere boyutu |
-| mainloop() |	Olay döngüsünün başlatılması |
+### Bu kodda öğreneceğimiz ilk kavramlar
+
+| Kod | Görevi |
+| :--- | :--- |
+| `import` | Modülün içe aktarılması |
+| `as tk` | Modüle takma isim verilmesi |
+| `tk.Tk()` | Ana pencere nesnesinin oluşturulması |
+| `title()` | Nesnenin metodunun çağrılması |
+| `geometry()` | Pencere boyutunun belirlenmesi |
+| `minsize()` | Minimum pencere boyutu |
+| `mainloop()` | Olay döngüsünün başlatılması |
